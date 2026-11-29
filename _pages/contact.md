@@ -9,7 +9,7 @@ permalink: /contact/
 <br/>
 ### **Dr. Jingwen Yan** 
 
-Professor
+Professor <br>
 Director of Bioinformatics <br>
 Department of Biomedical Engineering and Informatics <br>
 Luddy School of Informatics, Computing and Engineering <br>
